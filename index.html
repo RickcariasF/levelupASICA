@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Programa de Practicantes – Grupo ASICA</title>
+  <meta name="description" content="Únete al Programa de Practicantes de Grupo ASICA: modalidad remota, formación en Observabilidad (Datadog), SASE (Cato Networks), Ciberseguridad (Hack The Box), Soporte TI Nivel 1 y más." />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    /* utilidades pequeñas */
+    .glass{backdrop-filter:saturate(180%) blur(8px); background:rgba(255,255,255,.08)}
+    .radial{background:radial-gradient(ellipse at top,#0ea5e9 0%,transparent 45%),radial-gradient(ellipse at bottom,#22c55e 0%,transparent 55%)}
+    .grid-pattern{background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:24px 24px}
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 selection:bg-cyan-300/40 selection:text-slate-900">
+
+  <!-- NAV -->
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-slate-950/70 backdrop-blur">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2 font-semibold tracking-wide">
+        <span class="inline-block h-8 w-8 rounded-xl bg-cyan-500"></span>
+        <span>Grupo ASICA</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#beneficios" class="hover:text-cyan-300">Beneficios</a>
+        <a href="#formacion" class="hover:text-cyan-300">Formación</a>
+        <a href="#proceso" class="hover:text-cyan-300">Proceso</a>
+      </nav>
+      <a href="#postular" class="inline-flex items-center gap-2 rounded-xl bg-cyan-500 px-4 py-2 text-slate-900 font-semibold hover:bg-cyan-400 transition">Postular</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden radial grid-pattern">
+    <div class="absolute inset-0 opacity-20"></div>
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <div class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-200">
+            <span class="h-2 w-2 rounded-full bg-green-400"></span> Modalidad remota
+          </div>
+          <h1 class="mt-4 text-4xl sm:text-5xl font-extrabold leading-tight tracking-tight">
+            Programa de Practicantes <span class="text-cyan-400">ASICA</span>
+          </h1>
+          <p class="mt-4 text-slate-300 max-w-2xl">
+            Aprende en proyectos reales y acelera tu carrera en TI con mentores de Grupo ASICA. Observabilidad, SASE, ciberseguridad práctica y soporte técnico L1, todo en un entorno remoto y colaborativo.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#postular" class="inline-flex items-center justify-center rounded-xl bg-cyan-500 px-6 py-3 font-semibold text-slate-900 hover:bg-cyan-400 transition">Postular ahora</a>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="aspect-[4/3] w-full rounded-2xl border border-white/10 bg-gradient-to-tr from-cyan-500/10 via-emerald-500/10 to-fuchsia-500/10 p-1">
+            <div class="h-full w-full rounded-2xl glass grid place-items-center">
+              <div class="grid grid-cols-3 gap-6 p-8 w-full">
+                <div class="rounded-xl border border-white/10 bg-white/5 p-6">
+                  <p class="text-sm text-slate-300">Observabilidad</p>
+                  <h3 class="mt-2 text-xl font-bold">Datadog</h3>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-white/5 p-6">
+                  <p class="text-sm text-slate-300">SASE</p>
+                  <h3 class="mt-2 text-xl font-bold">Cato Networks</h3>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-white/5 p-6">
+                  <p class="text-sm text-slate-300">Ciberseguridad</p>
+                  <h3 class="mt-2 text-xl font-bold">Hack The Box</h3>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-white/5 p-6">
+                  <p class="text-sm text-slate-300">Soporte</p>
+                  <h3 class="mt-2 text-xl font-bold">TI Nivel 1</h3>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-white/5 p-6">
+                  <p class="text-sm text-slate-300">Creatividad</p>
+                  <h3 class="mt-2 text-xl font-bold">Proyectos</h3>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-white/5 p-6">
+                  <p class="text-sm text-slate-300">Ciclo de vida</p>
+                  <h3 class="mt-2 text-xl font-bold">Software</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section id="beneficios" class="py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl sm:text-4xl font-bold">¿Por qué unirte?</h2>
+        <p class="mt-3 text-slate-300">Te formarás en tecnologías usadas por empresas modernas mientras construyes un portafolio con impacto real.</p>
+      </div>
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="text-xl font-semibold">Modalidad 100% remota</h3>
+          <p class="mt-2 text-slate-300">Colabora desde cualquier lugar con herramientas en la nube y ceremonias ágiles.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="text-xl font-semibold">Mentoría + feedback</h3>
+          <p class="mt-2 text-slate-300">Acompañamiento semanal, revisión de tareas y planes de mejora personalizados.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="text-xl font-semibold">Ruta formativa clara</h3>
+          <p class="mt-2 text-slate-300">Hitos con resultados medibles y evaluación práctica por módulo.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="text-xl font-semibold">Creatividad en acción</h3>
+          <p class="mt-2 text-slate-300">Libertad para proponer mejoras y construir soluciones de valor.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="text-xl font-semibold">Certificados externos</h3>
+          <p class="mt-2 text-slate-300">Reconocimiento por módulo (observabilidad, SASE, ciberseguridad).</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="text-xl font-semibold">Red de contactos</h3>
+          <p class="mt-2 text-slate-300">Conecta con profesionales de innovación y tecnología en ASICA.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMACIÓN / TRACKS -->
+  <section id="formacion" class="py-20 border-y border-white/10 bg-white/5">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl sm:text-4xl font-bold">Plan de formación</h2>
+        <p class="mt-3 text-slate-300">Domina conceptos clave con práctica guiada y laboratorios.</p>
+      </div>
+      <div class="mt-10 grid gap-6 lg:grid-cols-3">
+        <!-- Datadog -->
+        <article class="rounded-2xl border border-white/10 bg-slate-900 p-6">
+          <div class="flex items-center gap-2 text-sm text-cyan-300">
+            <span class="h-2 w-2 rounded-full bg-cyan-400"></span> Observabilidad
+          </div>
+          <h3 class="mt-2 text-2xl font-bold">Datadog</h3>
+          <ul class="mt-4 space-y-2 text-slate-300 list-disc list-inside">
+            <li>Métricas, logs y trazas (APM)</li>
+            <li>DBM, NDM/NPM y dashboards</li>
+            <li>Alertas, monitores y runbooks</li>
+          </ul>
+        </article>
+        <!-- Cato -->
+        <article class="rounded-2xl border border-white/10 bg-slate-900 p-6">
+          <div class="flex items-center gap-2 text-sm text-emerald-300">
+            <span class="h-2 w-2 rounded-full bg-emerald-400"></span> SASE
+          </div>
+          <h3 class="mt-2 text-2xl font-bold">Cato Networks</h3>
+          <ul class="mt-4 space-y-2 text-slate-300 list-disc list-inside">
+            <li>Arquitectura SASE y conectividad</li>
+            <li>Políticas, seguridad y SD-WAN</li>
+            <li>Operación y resolución de incidencias</li>
+          </ul>
+        </article>
+        <!-- Hack The Box -->
+        <article class="rounded-2xl border border-white/10 bg-slate-900 p-6">
+          <div class="flex items-center gap-2 text-sm text-fuchsia-300">
+            <span class="h-2 w-2 rounded-full bg-fuchsia-400"></span> Ciberseguridad
+          </div>
+          <h3 class="mt-2 text-2xl font-bold">Hack The Box</h3>
+          <ul class="mt-4 space-y-2 text-slate-300 list-disc list-inside">
+            <li>Fundamentos de ofensiva/defensiva</li>
+            <li>Laboratorios guiados</li>
+            <li>Buenas prácticas y ética</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="mt-10 grid gap-6 lg:grid-cols-2">
+        <!-- Soporte L1 -->
+        <article class="rounded-2xl border border-white/10 bg-slate-900 p-6">
+          <div class="flex items-center gap-2 text-sm text-amber-300">
+            <span class="h-2 w-2 rounded-full bg-amber-400"></span> Operaciones
+          </div>
+          <h3 class="mt-2 text-2xl font-bold">Soporte técnico TI – Nivel 1</h3>
+          <ul class="mt-4 space-y-2 text-slate-300 list-disc list-inside">
+            <li>Gestión de tickets y SLAs</li>
+            <li>Procedimientos de escalamientos</li>
+            <li>Base de conocimiento y comunicación efectiva</li>
+          </ul>
+        </article>
+        <!-- Ciclo de vida + Creatividad -->
+        <article class="rounded-2xl border border-white/10 bg-slate-900 p-6">
+          <div class="flex items-center gap-2 text-sm text-violet-300">
+            <span class="h-2 w-2 rounded-full bg-violet-400"></span> Cultura & Producto
+          </div>
+          <h3 class="mt-2 text-2xl font-bold">Creatividad & Ciclo de Vida de Software</h3>
+          <ul class="mt-4 space-y-2 text-slate-300 list-disc list-inside">
+            <li>Ideación, prototipos y validación</li>
+            <li>Planificación ágil (Scrum/Kanban)</li>
+            <li>Release, observabilidad y mejora continua</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section id="proceso" class="py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl sm:text-4xl font-bold">Proceso de postulación</h2>
+        <p class="mt-3 text-slate-300">Rápido y claro: queremos ver tu motivación y ganas de aprender.</p>
+      </div>
+      <ol class="mt-10 grid gap-6 lg:grid-cols-4">
+        <li class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <p class="text-sm text-slate-400">Paso 1</p>
+          <h3 class="text-xl font-semibold mt-1">Completa el formulario</h3>
+          <p class="mt-2 text-slate-300">Datos básicos, universidad y áreas de interés.</p>
+        </li>
+        <!--<li class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <p class="text-sm text-slate-400">Paso 2</p>
+          <h3 class="text-xl font-semibold mt-1">Reto corto</h3>
+          <p class="mt-2 text-slate-300">Ejercicio práctico de 60–90 minutos.</p>
+        </li>-->
+        <li class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <p class="text-sm text-slate-400">Paso 2</p>
+          <h3 class="text-xl font-semibold mt-1">Entrevista</h3>
+          <p class="mt-2 text-slate-300">Conoce al equipo y cuéntanos tus metas.</p>
+        </li>
+        <li class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <p class="text-sm text-slate-400">Paso 3</p>
+          <h3 class="text-xl font-semibold mt-1">¡Bienvenida/o!</h3>
+          <p class="mt-2 text-slate-300">Onboarding y asignación de mentor.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CTA POSTULAR -->
+  <section id="postular" class="py-20 border-y border-white/10 bg-gradient-to-tr from-cyan-500/10 via-emerald-500/10 to-fuchsia-500/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl sm:text-4xl font-bold">¿Listo para empezar?</h2>
+      <p class="mt-3 text-slate-300 max-w-2xl mx-auto">Postula hoy y da el primer paso hacia una carrera en TI con impacto real. Modalidad remota, retos prácticos y guía de expertos.</p>
+      <div class="mt-8 flex justify-center">
+        <a href="#" class="rounded-2xl bg-cyan-500 px-8 py-3 font-semibold text-slate-900 hover:bg-cyan-400 transition">Ir al formulario</a>
+      </div>
+      <p class="mt-4 text-sm text-slate-400">¿Tienes dudas? Contacta a sporte@grupoasica.com.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <!--<section id="faq" class="py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl sm:text-4xl font-bold">Preguntas frecuentes</h2>
+      </div>
+      <div class="mt-10 grid gap-6 md:grid-cols-2">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="text-lg font-semibold">¿La práctica es remunerada?</h3>
+          <p class="mt-2 text-slate-300">no.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="text-lg font-semibold">¿Cuál es la dedicación semanal?</h3>
+          <p class="mt-2 text-slate-300">Entre 20 y 30 horas, flexible con tus clases. Se acuerda un horario con tu mentor.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="text-lg font-semibold">¿Recibiré certificación?</h3>
+          <p class="mt-2 text-slate-300">Sí, se entregan constancias internas por módulo completado y una carta final de participación.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="text-lg font-semibold">¿Qué necesito para iniciar?</h3>
+          <p class="mt-2 text-slate-300">Computadora, buena conexión a internet y ganas de aprender. Nosotros te guiamos en lo demás.</p>
+        </div>
+      </div>
+    </div>
+  </section>-->
+
+  <!-- FOOTER -->
+  <footer class="py-10 border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-sm text-slate-400">© <span id="year"></span> Grupo ASICA. Todos los derechos reservados.</p>
+      
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
